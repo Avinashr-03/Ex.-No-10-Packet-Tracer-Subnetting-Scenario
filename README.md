@@ -17,7 +17,9 @@ ________________________________________<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1 ↔ R2 serial link, each router connected to two switches with PCs attached.)<br>
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/1bd76252-5a0f-4f1c-ae87-ef7cee6b6f11" />
+
 ________________________________________
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -106,11 +108,12 @@ o	Ping across LANs (PC1 ↔ PC3)<br>
 o	Ping across WAN (PC2 ↔ PC4)<br>
 ________________________________________<br>
 # Commands Used (Summary)
-•	Mode/navigation: enable, configure terminal, end<br>
-•	Interface config: interface g0/0, ip address, no shutdown<br>
-•	Show/verify: show ip interface brief, show ip route<br>
-•	Save: copy running-config startup-config<br>
-________________________________________<br>
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/20a8d2ec-118a-49c7-acfb-1053a1b3b7ec" />
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/e7bcbbe0-6037-4041-bbca-e2ce0095b785" />
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/0cabbdc5-3f68-4fb5-8eec-3070aea7eb22" />
+
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2<br>
 •	Successful pings PC ↔ PC<br>
